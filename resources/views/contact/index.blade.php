@@ -10,7 +10,7 @@
     <div class="page-hero">
         <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1800&q=80" alt="Contact" class="absolute inset-0 w-full h-full object-cover opacity-25">
         <div class="absolute inset-0 bg-gradient-to-b from-ink-950/70 via-ink-950/40 to-ink-950/85"></div>
-        <div class="absolute inset-5 border border-cream-50/12 pointer-events-none"></div>
+        <div class="absolute inset-5 border border-cream-50/10 pointer-events-none"></div>
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-24 text-center">
             <p class="eyebrow-light">✦ &nbsp; Write to the House &nbsp; ✦</p>
             <h1 class="mt-4 font-display text-5xl md:text-6xl text-cream-50">Contact <span class="italic text-brass-200">Us</span></h1>
@@ -45,7 +45,7 @@
 
         <div class="grid lg:grid-cols-5 gap-8">
             <div class="lg:col-span-3">
-            <div class="border border-ink-900/12 bg-white shadow-[0_30px_60px_-30px_rgba(20,17,13,0.4)]">
+            <div class="border border-ink-900/10 bg-white shadow-[0_30px_60px_-30px_rgba(20,17,13,0.4)]">
                 <div class="h-1 bg-gradient-to-r from-brass-700 via-brass-400 to-brass-700"></div>
                 <form method="POST" action="{{ route('contact.store') }}" class="p-8 md:p-10 space-y-6">
                     @csrf

@@ -5,7 +5,7 @@
     <div class="page-hero">
         <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1800&q=80" alt="Rooms" class="absolute inset-0 w-full h-full object-cover opacity-30">
         <div class="absolute inset-0 bg-gradient-to-b from-ink-950/70 via-ink-950/40 to-ink-950/85"></div>
-        <div class="absolute inset-5 border border-cream-50/12 pointer-events-none"></div>
+        <div class="absolute inset-5 border border-cream-50/10 pointer-events-none"></div>
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-24 text-center">
             <p class="eyebrow-light">✦ &nbsp; Stay With Us &nbsp; ✦</p>
             <h1 class="mt-4 font-display text-5xl md:text-6xl text-cream-50">Rooms <span class="italic text-brass-200">& Suites</span></h1>

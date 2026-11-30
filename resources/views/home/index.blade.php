@@ -5,7 +5,7 @@
     {{-- ══ HERO ══ --}}
     <div class="relative bg-ink-950 overflow-hidden">
         <div class="absolute inset-0">
-            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=80" alt="Hotel" class="w-full h-full object-cover">
+            <img src="{{ asset('images/hotel/suite-executive-1.webp') }}" alt="{{ $hotelName }} Executive Suite" fetchpriority="high" class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-b from-ink-950/70 via-ink-950/45 to-ink-950/80"></div>
         </div>
         <div class="absolute inset-5 md:inset-8 border border-cream-50/15 pointer-events-none"></div>
@@ -83,8 +83,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 grid lg:grid-cols-2 gap-14 items-center">
             <div class="relative">
                 <div class="grid grid-cols-12 gap-4">
-                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&q=80" alt="Suite" class="col-span-8 h-[420px] object-cover">
-                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=700&q=80" alt="Detail" class="col-span-4 h-[420px] object-cover mt-10">
+                    <img src="{{ asset('images/hotel/suite-deluxe-1.webp') }}" alt="Deluxe Suite" loading="lazy" class="col-span-8 h-[420px] object-cover">
+                    <img src="{{ asset('images/hotel/bar-counter.webp') }}" alt="Hotel Bar" loading="lazy" class="col-span-4 h-[420px] object-cover mt-10">
                 </div>
                 <div class="absolute -bottom-6 left-6 md:left-10 bg-ink-950 text-cream-50 px-8 py-6 shadow-2xl">
                     <p class="font-display text-5xl text-brass-300">25<span class="text-2xl align-top">+</span></p>
@@ -237,7 +237,7 @@
 
     {{-- ══ CTA ══ --}}
     <section class="relative bg-ink-950 overflow-hidden">
-        <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1800&q=80" alt="Hotel at dusk" class="absolute inset-0 w-full h-full object-cover opacity-25">
+        <img src="{{ asset('images/hotel/lounge-wide.webp') }}" alt="{{ $hotelName }} Lounge" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-25">
         <div class="absolute inset-0 bg-gradient-to-b from-ink-950/60 via-ink-950/40 to-ink-950/80"></div>
         <div class="absolute inset-5 border border-brass-400/25 pointer-events-none"></div>
         <div class="relative max-w-3xl mx-auto px-6 py-20 md:py-28 text-center">
